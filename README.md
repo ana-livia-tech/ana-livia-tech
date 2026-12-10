@@ -1,56 +1,71 @@
-# Olá! Eu sou Ana Lívia 
+# 👋 Olá! Eu sou Ana Lívia
 
-Estudante de Análise e Desenvolvimento de Sistemas.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas – Fasul**.
 
 Tenho interesse em tecnologia, desenvolvimento de software, análise de dados e soluções digitais. Estou em constante aprendizado, desenvolvendo projetos práticos para aprimorar meus conhecimentos e ampliar minha experiência na área de TI.
 
-## Tecnologias e ferramentas
+## 💻 Tecnologias e Ferramentas
 
-- **Front-End:** HTML5, CSS3 e JavaScript.
-- **Programação:** Python e Java.
-- **Banco de Dados:** SQL.
-- **Análise de Dados:** Power BI e Excel.
-- **Ferramentas:** Git, GitHub e Visual Studio Code.
+### Desenvolvimento Web
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-##  Projetos em destaque
+### Linguagens de Programação
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Banco de Dados
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Análise de Dados
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### Ferramentas
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## 🚀 Projetos em Destaque
 
 ### 🐾 MiauAu Pet Shop
+Loja virtual desenvolvida com HTML, CSS e JavaScript, com catálogo de produtos e funcionalidades interativas.
 
-Loja virtual desenvolvida com HTML, CSS e JavaScript.
+![MiauAu Pet Shop](Site%20MiauAu.png)
 
-![MiauAu Pet Shop](./Site%20MiauAu.png)
-
-[Visualizar projeto](https://ana-livia-tech.github.io/MiauAu-Pet-Shop/) | [Repositório](https://github.com/ana-livia-tech/MiauAu-Pet-Shop)
+[🌐 Visualizar projeto](https://ana-livia-tech.github.io/MiauAu-Pet-Shop/) | [📂 Repositório](https://github.com/ana-livia-tech/MiauAu-Pet-Shop)
 
 ### 📊 Gatito PetShop — Dashboard de Vendas
+Projeto de Business Intelligence desenvolvido com Microsoft Power BI para visualização e análise de dados de vendas.
 
-Projeto de Business Intelligence desenvolvido com Microsoft Power BI.
+![Dashboard Gatito PetShop](dashboard.png)
 
-![Dashboard Gatito PetShop](./dashboard.png)
+[📂 Repositório](https://github.com/ana-livia-tech/Dashboard-Gatito-PetShop)
 
-[Repositório](https://github.com/ana-livia-tech/Dashboard-Gatito-PetShop)
+### 📚 Sem Segredos
+Portal educacional interativo para estudantes do 6º ano, com materiais didáticos, exercícios e simulados.
 
-###  Sem Segredos
-Portal educacional interativo com materiais didáticos, exercícios e simulados.
+[📂 Repositório](https://github.com/ana-livia-tech/sem-segredos-6ano)
 
-[Repositório](https://github.com/ana-livia-tech/sem-segredos-6ano)
+### 📦 Portal PAJ — Gestão de Estoque
+Projeto de desenvolvimento de um portal web voltado à organização e ao acompanhamento de estoque.
 
-###  Portal PAJ — Gestão de Estoque
-Projeto de desenvolvimento de um portal web para organização e acompanhamento de estoque.
+[📂 Repositório](https://github.com/ana-livia-tech/portal-paj-gestao-estoque)
 
-[Repositório](https://github.com/ana-livia-tech/portal-paj-gestao-estoque)
-
-##  Atualmente
+## 📖 Atualmente
 
 - Aprimorando meus conhecimentos em desenvolvimento Front-End e Back-End.
 - Estudando lógica de programação, Python, Java e SQL.
-- Desenvolvendo projetos para meu portfólio profissional.
+- Desenvolvendo projetos práticos para meu portfólio profissional.
 
-##  Contato
+## 📫 Contato
 
-- **LinkedIn:** [Ana Lívia](https://www.linkedin.com/in/analiviagarciasilva/)
-- **GitHub:** [ana-livia-tech](https://github.com/ana-livia-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/analiviagarciasilva/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ana-livia-tech)
 
 ---
 
-*Aprendizado contínuo, prática e evolução na tecnologia.* 
+✨ *Aprendizado contínuo, prática e evolução na tecnologia.*
