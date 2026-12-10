@@ -15,12 +15,18 @@ Tenho interesse em tecnologia, desenvolvimento de software, análise de dados e 
 ##  Projetos em destaque
 
 ### 🐾 MiauAu Pet Shop
+
 Loja virtual desenvolvida com HTML, CSS e JavaScript.
+
+![MiauAu Pet Shop](./Site%20MiauAu.png)
 
 [Visualizar projeto](https://ana-livia-tech.github.io/MiauAu-Pet-Shop/) | [Repositório](https://github.com/ana-livia-tech/MiauAu-Pet-Shop)
 
-###  Gatito PetShop — Dashboard de Vendas
+### 📊 Gatito PetShop — Dashboard de Vendas
+
 Projeto de Business Intelligence desenvolvido com Microsoft Power BI.
+
+![Dashboard Gatito PetShop](./dashboard.png)
 
 [Repositório](https://github.com/ana-livia-tech/Dashboard-Gatito-PetShop)
 
